@@ -1,6 +1,8 @@
 layout: sidebar
 style: light
 
+repository: ngromyko/personal-website
+
 plugins:
   - jekyll-octicons
   - jekyll-github-metadata
